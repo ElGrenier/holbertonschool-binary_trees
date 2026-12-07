@@ -2,7 +2,7 @@
 #include <stdlib.h>
 
 /**
- * binary_tree_postorder - goes through a binary tree using post-order traversal
+ * binary_tree_postorder - goes through a binary tree using post-order
  * @tree: pointer to the root node of the tree to traverse
  * @func: pointer to the function to call for each node
  */
