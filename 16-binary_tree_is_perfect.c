@@ -10,7 +10,7 @@
  */
 int binary_tree_is_perfect(const binary_tree_t *tree)
 {
-	size_t height, leaves;
+	int height, leaves;
 
 	if (tree == NULL)
 		return (0);
