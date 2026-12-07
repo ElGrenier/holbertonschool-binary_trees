@@ -64,5 +64,5 @@ int binary_tree_is_perfect(const binary_tree_t *tree)
 	height = binary_tree_height(tree);
 	leaves = binary_tree_leaves(tree);
 
-	return (leaves == (1 << height) - 1);
+	return (leaves == (1 << height));
 }
